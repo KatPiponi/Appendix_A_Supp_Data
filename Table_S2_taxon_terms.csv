@@ -1,0 +1,42 @@
+Group,Taxon,Base_search_terms,Primate_genera_added,N_genera_added
+Insects,Drosophilidae,"Drosophilidae; Drosophila; ""fruit fly""; ""fruit flies""",,0
+Insects,Tenebrionidae,"Tenebrionidae; Tribolium; ""flour beetle""",,0
+Insects,Carabidae,"Carabidae; ""ground beetle""",,0
+Insects,Scarabaeidae,"Scarabaeidae; Popillia; ""Japanese beetle""",,0
+Insects,Gryllidae,Gryllidae; Teleogryllus; cricket,,0
+Insects,Coenagrionidae,Coenagrionidae; Ischnura; damselfly,,0
+Insects,Cimicidae,"Cimicidae; Cimex; Afrocimex; ""bed bug""; ""bat bug""",,0
+Insects,Culicidae,Culicidae; mosquito,,0
+Insects,Lepidoptera,Lepidoptera; butterfly; moth,,0
+Insects,Termitidae,Termitidae; termite,,0
+Reptiles,Dactyloidae,Dactyloidae; Anolis; anole,,0
+Reptiles,Gekkonidae,Gekkonidae; gecko,,0
+Reptiles,Colubridae,"Colubridae; Thamnophis; ""garter snake""",,0
+Birds,Diomedeidae,Diomedeidae; Phoebastria; Diomedea; albatross,,0
+Birds,Laridae,Laridae; Larus; Sterna; gull; tern,,0
+Birds,Spheniscidae,Spheniscidae; Pygoscelis; Spheniscus; penguin,,0
+Birds,Anatidae,Anatidae; Cygnus; Anas; swan; goose; duck,,0
+Birds,Phoenicopteridae,Phoenicopteridae; Phoenicopterus; flamingo,,0
+Birds,Fringillidae,Fringillidae; finch,,0
+Birds,Psittacidae,Psittacidae; parrot,,0
+Non-primate mammals,Muridae,"Muridae; Rattus; Mus; ""rat""; ""mouse""",,0
+Non-primate mammals,Bovidae,Bovidae; Ovis; Bison; ram; sheep; bison,,0
+Non-primate mammals,Cervidae,Cervidae; deer,,0
+Non-primate mammals,Delphinidae,Delphinidae; Tursiops; dolphin,,0
+Non-primate mammals,Elephantidae,Elephantidae; Loxodonta; Elephas; elephant,,0
+Non-primate mammals,Equidae,Equidae; Equus; horse,,0
+Non-primate mammals,Hyaenidae,Hyaenidae; Crocuta; hyena; hyaena,,0
+Non-primate mammals,Vespertilionidae,Vespertilionidae; bat,,0
+Primates,Cercopithecidae,Cercopithecidae; macaque; baboon; vervet; langur; mangabey; guenon; colobus,Allenopithecus; Allochrocebus; Cercocebus; Cercopithecus; Chlorocebus; Erythrocebus; Lophocebus; Macaca; Mandrillus; Miopithecus; Nasalis; Papio; Piliocolobus; Presbytis; Procolobus; Pygathrix; Rhinopithecus; Rungwecebus; Semnopithecus; Simias; Theropithecus; Trachypithecus,22
+Primates,Platyrrhini,"Platyrrhini; ""New World monkey""; capuchin; marmoset; tamarin; ""spider monkey""; ""howler monkey""; ""squirrel monkey""; ""woolly monkey""",Alouatta; Aotus; Ateles; Brachyteles; Cacajao; Callicebus; Callimico; Callithrix; Carlito; Cebuella; Cebus; Cheracebus; Chiropotes; Lagothrix; Leontopithecus; Mico; Pithecia; Plecturocebus; Saguinus; Saimiri; Sapajus,21
+Primates,Hominidae,"Hominidae; ""great ape""; chimpanzee; bonobo; gorilla; orangutan",Pan; Pongo,2
+Primates,Hylobatidae,Hylobatidae; gibbon; siamang,Hoolock; Hylobates; Nomascus; Symphalangus,4
+Primates,Strepsirrhini,Strepsirrhini; lemur; loris; galago; potto; bushbaby,Allocebus; Arctocebus; Avahi; Cheirogaleus; Daubentonia; Eulemur; Euoticus; Galagoides; Hapalemur; Indri; Lepilemur; Microcebus; Mirza; Nycticebus; Otolemur; Paragalago; Perodicticus; Phaner; Prolemur; Propithecus; Pseudopotto; Sciurocheirus; Varecia,23
+Other invertebrates,Rhabditidae,"Rhabditidae; Caenorhabditis; ""C. elegans""; nematode",,0
+Other invertebrates,Calyptraeidae,"Calyptraeidae; Crepidula; ""slipper limpet""",,0
+Fish,Poeciliidae,Poeciliidae; Poecilia; guppy,,0
+Fish,Cichlidae,Cichlidae; cichlid,,0
+Fish,Goodeidae,Goodeidae; Girardinichthys,,0
+Amphibians,Bufonidae,Bufonidae; Bufo; toad,,0
+Amphibians,Ranidae,"Ranidae; Rana; ""frog""",,0
+Human,Homo sapiens,"""Homo sapiens""; human; humans",,0
